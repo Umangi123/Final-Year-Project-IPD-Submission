@@ -9,6 +9,7 @@ This project develops an interactive analytics dashboard to explore Sri Lanka’
 
 Key Features
 
+
 Integrated rice production, consumption, trade, and population data
 
 Interactive Power BI dashboard for trend analysis
@@ -21,17 +22,20 @@ Simple what-if analysis to test yield and land expansion scenarios
 
 Data Sources
 
+
 Department of Census and Statistics (Sri Lanka)
 
 FAOSTAT
 
 Tools Used
 
+
 Power BI & Power Query
 
 Python (pandas, numpy, statsmodels)
 
 Status
+
 
 Work in progress - this repository contains the forecasting and analytical components supporting the final year project.
 
